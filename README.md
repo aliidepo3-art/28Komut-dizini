@@ -1,0 +1,1 @@
+# 28Komut-dizini
